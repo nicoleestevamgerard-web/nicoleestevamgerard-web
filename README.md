@@ -4,6 +4,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/nicole-gerard-78b5bb24a/"><img src="https://img.shields.io/badge/LINKEDIN-120C26?style=for-the-badge&labelColor=120C26&color=120C26" alt="LINKEDIN"/></a>
+  <a href="https://nicoleestevamgerard-web.github.io/estudio-aprender/"><img src="https://img.shields.io/badge/EST%C3%9ADIO_APRENDER-120C26?style=for-the-badge&labelColor=120C26&color=120C26" alt="ESTÚDIO APRENDER"/></a>
 </p>
 
 <p><b>Designer Instrucional Sênior</b> · crio cursos, trilhas formativas e jogos educacionais<br/>
@@ -20,6 +21,10 @@
 </td>
 </tr>
 </table>
+
+<h3>Estúdio Aprender</h3>
+<p>Estúdio de experiências de aprendizagem: design instrucional, gamificação,<br/>jogos educacionais e aplicativos. Em sociedade com <a href="https://github.com/wendykayore"><b>Wendy Barbosa</b></a>.</p>
+<p><a href="https://nicoleestevamgerard-web.github.io/estudio-aprender/"><img src="https://img.shields.io/badge/VER_O_PORTF%C3%93LIO-3FE0C5?style=for-the-badge&labelColor=3FE0C5" alt="Ver o portfólio"/></a></p>
 
 <p>
   <img src="https://img.shields.io/badge/DESIGN_INSTRUCIONAL-3FE0C5?style=flat-square" alt="DESIGN INSTRUCIONAL"/><br/>
