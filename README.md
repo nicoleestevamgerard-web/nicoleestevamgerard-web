@@ -98,6 +98,6 @@ print(Nicole().estudar_backend(horas=20))   # → back-end nível 1 (200 XP)
   <img alt="Trilha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/nicoleestevamgerard-web/nicoleestevamgerard-web/output/trilha-dark.svg" />
 </picture>
 
-<sub>aprender é a melhor fase do jogo ✦ feito com didática, café e <code>git push</code></sub>
+<sub>aprender é a melhor fase do jogo · feito com didática, café e <code>git push</code></sub>
 
 </div>
