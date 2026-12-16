@@ -26,6 +26,15 @@
 <p>Estúdio de experiências de aprendizagem: design instrucional, gamificação,<br/>jogos educacionais e aplicativos. Em sociedade com <a href="https://github.com/wendykayore"><b>Wendy Barbosa</b></a>.</p>
 <p><a href="https://nicoleestevamgerard-web.github.io/estudio-aprender/"><img src="https://img.shields.io/badge/VER_O_PORTF%C3%93LIO-3FE0C5?style=for-the-badge&labelColor=3FE0C5" alt="Ver o portfólio"/></a></p>
 
+<h3>Jogos e experiências</h3>
+<table>
+<tr>
+<td align="center" width="33%"><b>Rumo à professorIA</b><br/><sub>Jogo autoral · aventura em plataforma<br/>com desafios de aprendizagem</sub><br/><br/><a href="https://rumoaprofessoria.htmly.com.br/"><img src="https://img.shields.io/badge/JOGAR-FF6FAE?style=for-the-badge&labelColor=FF6FAE" alt="Jogar Rumo à professorIA"/></a></td>
+<td align="center" width="33%"><b>Cartógrafo de Histórias</b><br/><sub>Missão interativa · narrativa com jogo,<br/>novidades e questionário</sub><br/><br/><a href="https://cerulean-chebakia-19de3c.netlify.app/"><img src="https://img.shields.io/badge/JOGAR-A78BFA?style=for-the-badge&labelColor=A78BFA" alt="Jogar Cartógrafo de Histórias"/></a></td>
+<td align="center" width="33%"><b>Sumário do Estudante e mais</b><br/><sub>Livro digital gamificado, mapa do professor<br/>e quiz interativo, no portfólio</sub><br/><br/><a href="https://nicoleestevamgerard-web.github.io/estudio-aprender/#projetos"><img src="https://img.shields.io/badge/VER_PROJETOS-3FE0C5?style=for-the-badge&labelColor=3FE0C5" alt="Ver projetos"/></a></td>
+</tr>
+</table>
+
 <p>
   <img src="https://img.shields.io/badge/DESIGN_INSTRUCIONAL-3FE0C5?style=flat-square" alt="DESIGN INSTRUCIONAL"/><br/>
   <img src="https://img.shields.io/badge/Articulate_Rise-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Articulate Rise"/>
