@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-nicole.svg",
+  "backgroundColor": "#0B0819",
+  "foregroundColor": "#F4EEFF",
+  "strongColor": "#FF6FAE",
+  "weakColor": "#6E5F99",
+  "radarColor": "#3FE0C5",
+  "growingAnimation": true,
+  "contribColors": ["#1A1438", "#3B2A6E", "#7A4FC7", "#FF6FAE", "#3FE0C5"]
+}
