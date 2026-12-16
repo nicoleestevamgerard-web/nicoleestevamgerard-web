@@ -6,9 +6,9 @@
   <a href="https://www.linkedin.com/in/nicole-gerard-78b5bb24a/"><img src="https://img.shields.io/badge/LINKEDIN-120C26?style=for-the-badge&labelColor=120C26&color=120C26" alt="LINKEDIN"/></a>
 </p>
 
-<p>🎓 <b>Designer Instrucional Sênior</b> · crio cursos, trilhas formativas e jogos educacionais<br/>
-🏆 <b>Participou do Hackathon CredSystem</b><br/>
-⌨️ <b>Nova quest:</b> aprendendo back-end</p>
+<p><b>Designer Instrucional Sênior</b> · crio cursos, trilhas formativas e jogos educacionais<br/>
+<b>Participou do Hackathon CredSystem</b><br/>
+<b>Nova quest:</b> aprendendo back-end</p>
 
 <p>
   <img src="https://img.shields.io/badge/DESIGN_INSTRUCIONAL-3FE0C5?style=flat-square" alt="DESIGN INSTRUCIONAL"/><br/>
