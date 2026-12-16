@@ -72,6 +72,7 @@ class Nicole:
     poderes   = ["trilhas formativas", "jogos educacionais", "gamificação", "storytelling educacional"]
     side_quest = "ilustração de livros infantis"
     idiomas   = {"português": "nativo", "inglês": "avançado", "espanhol": "avançado"}
+    dupla     = "Wendy Barbosa · 2º lugar no Hackathon Credsystem 2026"
 
     def __init__(self):
         self.xp_backend = 0
