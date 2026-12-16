@@ -1,0 +1,91 @@
+<div align="center">
+
+<img src="banner-nicole.svg" alt="Nicole Gerard — design instrucional, games e back-end" width="100%"/>
+
+<p>
+  <a href="https://www.linkedin.com/in/nicole-gerard-78b5bb24a/"><img src="https://img.shields.io/badge/LINKEDIN-120C26?style=for-the-badge&labelColor=120C26&color=120C26" alt="LINKEDIN"/></a>
+</p>
+
+<p>🎓 <b>Designer Instrucional Sênior</b> · crio cursos, trilhas formativas e jogos educacionais<br/>
+🏆 <b>Participou do Hackathon CredSystem</b><br/>
+⌨️ <b>Nova quest:</b> aprendendo back-end</p>
+
+<p>
+  <img src="https://img.shields.io/badge/DESIGN_INSTRUCIONAL-3FE0C5?style=flat-square" alt="DESIGN INSTRUCIONAL"/><br/>
+  <img src="https://img.shields.io/badge/Articulate_Rise-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Articulate Rise"/>
+  <img src="https://img.shields.io/badge/Articulate_Storyline-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Articulate Storyline"/>
+  <img src="https://img.shields.io/badge/Genially-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Genially"/>
+  <img src="https://img.shields.io/badge/H5P-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="H5P"/>
+  <img src="https://img.shields.io/badge/Canva-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Canva"/>
+  <img src="https://img.shields.io/badge/ADDIE-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="ADDIE"/>
+  <img src="https://img.shields.io/badge/Trilhas_Formativas-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Trilhas Formativas"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/GAMES_%26_GAMIFICA%C3%87%C3%83O-FF6FAE?style=flat-square" alt="GAMES & GAMIFICAÇÃO"/><br/>
+  <img src="https://img.shields.io/badge/Jogos_Educacionais-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Jogos Educacionais"/>
+  <img src="https://img.shields.io/badge/Gamifica%C3%A7%C3%A3o-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Gamificação"/>
+  <img src="https://img.shields.io/badge/Storytelling-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Storytelling"/>
+  <img src="https://img.shields.io/badge/Kahoot-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=kahoot&logoColor=FF6FAE" alt="Kahoot"/>
+  <img src="https://img.shields.io/badge/Padlet-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=padlet&logoColor=FF6FAE" alt="Padlet"/>
+  <img src="https://img.shields.io/badge/Ilustra%C3%A7%C3%A3o-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Ilustração"/>
+  <img src="https://img.shields.io/badge/Photoshop-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Photoshop"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/BACK--END_%C2%B7_N%C3%8DVEL_1-FFD166?style=flat-square" alt="BACK-END · NÍVEL 1"/><br/>
+  <img src="https://img.shields.io/badge/Python-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=python&logoColor=FFD166" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="SQL"/>
+  <img src="https://img.shields.io/badge/APIs_REST-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="APIs REST"/>
+  <img src="https://img.shields.io/badge/Git-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=git&logoColor=FFD166" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=github&logoColor=FFD166" alt="GitHub"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/TAMB%C3%89M_NO_INVENT%C3%81RIO-A78BFA?style=flat-square" alt="TAMBÉM NO INVENTÁRIO"/><br/>
+  <img src="https://img.shields.io/badge/Educa%C3%A7%C3%A3o_Corporativa-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Educação Corporativa"/>
+  <img src="https://img.shields.io/badge/ESG-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="ESG"/>
+  <img src="https://img.shields.io/badge/LGPD-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="LGPD"/>
+  <img src="https://img.shields.io/badge/Compliance-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Compliance"/>
+  <img src="https://img.shields.io/badge/IA_na_Educa%C3%A7%C3%A3o-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="IA na Educação"/>
+  <img src="https://img.shields.io/badge/Ingl%C3%AAs_%C2%B7_Espanhol-120C26?style=flat-square&labelColor=120C26&color=120C26" alt="Inglês · Espanhol"/>
+</p>
+
+</div>
+
+```python
+# nicole.py — ficha da personagem
+class Nicole:
+    classe    = "Designer Instrucional Sênior"
+    formacao  = ["Mestra em Ciências Humanas", "Pós em Design Instrucional", "Letras", "Filosofia (cursando)"]
+    poderes   = ["trilhas formativas", "jogos educacionais", "gamificação", "storytelling educacional"]
+    side_quest = "ilustração de livros infantis"
+    idiomas   = {"português": "nativo", "inglês": "avançado", "espanhol": "avançado"}
+
+    def __init__(self):
+        self.xp_backend = 0
+
+    def estudar_backend(self, horas: int) -> str:
+        self.xp_backend += horas * 10
+        nivel = 1 + self.xp_backend // 500
+        return f"back-end nível {nivel} ({self.xp_backend} XP)"
+
+
+print(Nicole().estudar_backend(horas=20))   # → back-end nível 1 (200 XP)
+```
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-nicole.svg" width="1000" alt="Gráfico 3D de contribuições"/>
+
+<img src="https://streak-stats.demolab.com?user=nicoleestevamgerard-web&theme=transparent&hide_border=true&ring=3FE0C5&fire=FF6FAE&currStreakNum=3FE0C5&sideNums=3FE0C5&currStreakLabel=FFD166&sideLabels=B7A9D9&dates=6E5F99&stroke=2A2150&card_width=1000" alt="Sequência de contribuições"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicoleestevamgerard-web/nicoleestevamgerard-web/output/trilha-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nicoleestevamgerard-web/nicoleestevamgerard-web/output/trilha.svg" />
+  <img alt="Trilha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/nicoleestevamgerard-web/nicoleestevamgerard-web/output/trilha-dark.svg" />
+</picture>
+
+<sub>aprender é a melhor fase do jogo ✦ feito com didática, café e <code>git push</code></sub>
+
+</div>
