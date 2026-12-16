@@ -7,8 +7,19 @@
 </p>
 
 <p><b>Designer Instrucional Sênior</b> · crio cursos, trilhas formativas e jogos educacionais<br/>
-<b>Participou do Hackathon CredSystem</b><br/>
 <b>Nova quest:</b> aprendendo back-end</p>
+
+<table>
+<tr>
+<td width="44%" align="center"><img src="https://raw.githubusercontent.com/wendykayore/wendykayore/main/assets/hackathon-credsystem.jpg" width="280" alt="Tela principal do app Portal do Cliente, aberta num celular"/></td>
+<td align="center">
+<h3>🥈 2º lugar · Hackathon Credsystem 2026</h3>
+<p><b>Portal do Cliente</b>: app Android de serviços financeiros<br/>(login, conta e cartões), desenvolvido em dupla com<br/><a href="https://github.com/wendykayore"><b>Wendy Barbosa</b></a>.</p>
+<p><img src="https://img.shields.io/badge/React_Native-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=react&logoColor=3FE0C5" alt="React Native"/> <img src="https://img.shields.io/badge/Expo-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=expo&logoColor=FF6FAE" alt="Expo"/> <img src="https://img.shields.io/badge/TypeScript-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=typescript&logoColor=A78BFA" alt="TypeScript"/> <img src="https://img.shields.io/badge/Android-120C26?style=flat-square&labelColor=120C26&color=120C26&logo=android&logoColor=3FE0C5" alt="Android"/></p>
+<sub>🔒 Código em repositório privado, acesso sob solicitação.</sub>
+</td>
+</tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/badge/DESIGN_INSTRUCIONAL-3FE0C5?style=flat-square" alt="DESIGN INSTRUCIONAL"/><br/>
